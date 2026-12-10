@@ -475,11 +475,11 @@ Planned or under consideration:
 
 ## About the Author
 
-OctSem is designed and developed by **Mohd. Almaaz Riyaz**, a BCA student and aspiring web developer from Uttar Pradesh, India, who enjoys building practical AI and web projects.
+OctSem is designed and developed by **Mohd. Almaaz Riyaz**, a BCA student and aspiring Python developer from Uttar Pradesh, India, who enjoys building practical AI/ML projects.
 
-- **LinkedIn:** *add your LinkedIn profile link here*
-- **GitHub:** *add your GitHub profile link here*
-- **Email:** *add your contact email here*
+- **LinkedIn:** *www.linkedin.com/in/almaaz-riyaz-z91*
+- **GitHub:** *https://github.com/almaazriyaz91*
+- **Email:** *almaazriyaz5@gmail.com*
 
 If you are a recruiter, mentor, or fellow developer interested in the project, feel free to get in touch. I would be happy to explain the design or walk through a live demo of OctSem.
 
